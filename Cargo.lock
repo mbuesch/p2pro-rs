@@ -3125,9 +3125,9 @@ checksum = "04744f49eae99ab78e0d5c0b603ab218f515ea8cfe5a456d7629ad883a3b6e7d"
 
 [[package]]
 name = "oxideav-avi"
-version = "0.0.11"
+version = "0.0.12"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "c028cd2f62f81f311cecea8009c5cb201a82700c70039b1e6c5e0e79b1eed63d"
+checksum = "8f4359886b358d651c9412a6cc83acd5cbca6d27ce7932931081d2195d08ec2a"
 dependencies = [
  "oxideav-core",
 ]
@@ -3145,9 +3145,9 @@ dependencies = [
 
 [[package]]
 name = "oxideav-huffyuv"
-version = "0.0.4"
+version = "0.0.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "26e5bf160a1871c387d8ae637e2c246c7026dadae68ffff8402420aec943daab"
+checksum = "2282d6f1a3429eff330e09a00503868f78fb6f047521ba76e89dd036bf49cec9"
 dependencies = [
  "oxideav-core",
 ]
