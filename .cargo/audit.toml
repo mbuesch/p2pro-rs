@@ -1,0 +1,17 @@
+# -*- coding: utf-8 -*-
+
+[advisories]
+ignore = [
+    # fxhash - no longer maintained
+    "RUSTSEC-2025-0057",
+    # paste - no longer maintained
+    "RUSTSEC-2024-0436",
+    # proc-macro-error is unmaintained
+    "RUSTSEC-2024-0370",
+    # glib 0.18.5 - Unsound, but dioxus currently indirectly depends on it
+    "RUSTSEC-2024-0429",
+    # rand 0.7.3 - Unsound, but dioxus currently indirectly depends on it
+    "RUSTSEC-2026-0097",
+]
+
+# vim: ts=4 sw=4 expandtab
