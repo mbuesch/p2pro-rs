@@ -1,20 +1,20 @@
 use crate::render::RenderedFrame;
 use crate::video::VideoTarget;
-use chrono::prelude::*;
 use image::{
     ExtendedColorType, ImageEncoder,
     codecs::png::{CompressionType, FilterType, PngEncoder},
 };
+use jiff::ZonedDateTime;
 
 fn make_filename() -> String {
-    Local::now()
-        .format("p2pro_%Y-%m-%d_%H-%M-%S.png")
+    ZonedDateTime::now()
+        .strftime("p2pro_%Y-%m-%d_%H-%M-%S.png")
         .to_string()
 }
 
 fn make_video_filename() -> String {
-    Local::now()
-        .format("p2pro_%Y-%m-%d_%H-%M-%S.avi")
+    ZonedDateTime::now()
+        .strftime("p2pro_%Y-%m-%d_%H-%M-%S.avi")
         .to_string()
 }
 

@@ -34,11 +34,11 @@ android_logger = "0.15"
 anyhow = "1"
 autocfg = "1"
 base64 = "0.23"
-chrono = "0.4"
 clap = "4"
 curveipo = { version = "1", features = [ "fastfloat" ] }
 dioxus = { version = "0.7", default-features = false }
 image = { version = "0.25", default-features = false }
+jiff = "1"
 jni = "0.22"
 libc = "0.2"
 log = "0.4"
@@ -56,9 +56,9 @@ v4l = "0.14"
 [dependencies]
 anyhow.workspace = true
 base64.workspace = true
-chrono.workspace = true
 curveipo.workspace = true
 image.workspace = true
+jiff.workspace = true
 libc.workspace = true
 log.workspace = true
 movavg.workspace = true
